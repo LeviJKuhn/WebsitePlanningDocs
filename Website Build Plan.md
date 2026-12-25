@@ -31,9 +31,19 @@
 - **Done when:** tests confirm the public cannot read pending drawings or approve any
 
 ## Needed from you
-- [ ] Photo, one-line intro, resume PDF, social links
-- [ ] Two to four projects, each with a sentence or two and any links
-- [ ] A free Supabase account, before Phase 4
+- [x] Photo, one-line intro, resume PDF, social links ✅ 2026-12-24
+	- I want this photo to be cropped so that it only include me. Here is the photo:![[Nice Selfie.png]]
+	- One-line intro: "I'm a Machine Learning Engineer specializing in Agentic Workflows and Computer Vision."
+	- Resume PDF:![[Levi_Kuhn_Resume.pdf]]
+	- Socials: 
+		- (206) 920-5114
+		- ljkuhn33@gmail.com
+		- linkedin.com/in/levijkuhn
+		- github.com/LeviJKuhn
+- [x] Two to four projects, each with a sentence or two and any links ✅ 2026-12-24
+	- A project I recently completed is a Solar Panel Defect Detection model using computer vision found here: https://github.com/LeviJKuhn/PanelVision. Come up with a single sentence for this project
+	- A project Im currently working on is an agentic queue which will be used to complete this project found here: https://github.com/LeviJKuhn/AgenticQueue. Come up with a stand-in sentence for this project, it will likely change later
+- [x] A free Supabase account, before Phase 4 ✅ 2026-12-24
 
 ## Open questions
 1. Visual style? Recommend rauno.me-style restraint, with one bold accent color and anime.js-like motion.
