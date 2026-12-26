@@ -5,10 +5,26 @@
 **Page order:** intro, projects, resume, drawing wall, with socials in the intro and footer.
 
 ## Phase 1: Skeleton, live on day one
-- [ ] Create the Astro project in the `LeviJKuhn.github.io` repo, replacing the "Testing" page
-- [ ] Add a GitHub Actions workflow that builds and publishes on each push to `master`
-- [ ] You: set Settings > Pages > Source to "GitHub Actions", then commit and push
+- [x] Create the Astro project in the `LeviJKuhn.github.io` repo, replacing the "Testing" page ✅ 2026-12-26
+- [x] Add a GitHub Actions workflow that builds and publishes on each push to `master` ✅ 2026-12-26
+- [x] You: set Settings > Pages > Source to "GitHub Actions", then commit and push ✅ 2026-12-26
 - **Done when:** a placeholder page is live at https://levijkuhn.github.io/
+
+## Phase 1.5: Checks
+Done by hand, not through AgenticQueue: the queue needs these checks to judge its own work. Features from Phase 2 on can be queue work items.
+- [ ] Add the dev packages: `@playwright/test`, `@axe-core/playwright`, `@astrojs/check`, `typescript@6`, `eslint`, `eslint-plugin-astro` and what they require
+	- TypeScript 6, not 7: `@astrojs/check` 0.9.12 doesn't support 7 yet
+- [ ] `npm test`: Playwright tests in `tests/`, run in Chromium against the built site
+	- Title, description and canonical link; name, intro and social links; no console errors or failed requests
+	- No sideways scrolling at 375px wide; every link reachable by keyboard
+	- Accessibility check in light and dark mode, with no violations
+- [ ] `npm run lint`: `astro check` plus ESLint, failing on any warning
+- [ ] `npm run demo`: a captioned walkthrough, separate from `npm test`, that records a 720p WebM video and a screenshot per step
+	- Steps: desktop, phone width, dark mode, keyboard navigation
+- [ ] GitHub Actions workflow that runs the build, linting and tests on pull requests
+- [ ] Ignore reports, videos and screenshots in git, and list the commands and the one-time `npx playwright install chromium` in `README.md`
+- [ ] You: fill in `test`, `lint` and `demo` in the AgenticQueue repo note (`Repos/MyWebsite.md`), and remove its "Gaps in the gate" line about them
+- **Done when:** a pull request that breaks the page fails its checks
 
 ## Phase 2: Recruiter content
 - [ ] Intro with photo, one-liner and socials
