@@ -40,9 +40,12 @@ Please provide potentially interesting designs to be inspired by:
 - For the drawing wall:
 	- https://tldraw.dev/ - infinite canvas; good reference for how drawing should feel
 
+I really like the simplicity and clear cut nature of https://brittanychiang.com/ with intuitive scrolling behavior. I think if we could emulate something similar that would be great. 
+
+
 The github repo for this note vault is:
 - https://github.com/LeviJKuhn/WebsitePlanningDocs
 
 The github repo for the code behind the site is:
-- [[https://levijkuhn.github.io/](https://levijkuhn.github.io/)](https://github.com/LeviJKuhn/LeviJKuhn.github.io)
+- https://github.com/LeviJKuhn/LeviJKuhn.github.io
 
