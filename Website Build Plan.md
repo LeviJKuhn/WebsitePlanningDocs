@@ -34,9 +34,8 @@
 - [x] Photo, one-line intro, resume PDF, social links ✅ 2026-12-24
 	- I want this photo to be cropped so that it only include me. Here is the photo:![[Nice Selfie.png]]
 	- One-line intro: "I'm a Machine Learning Engineer specializing in Agentic Workflows and Computer Vision."
-	- Resume PDF:![[Levi_Kuhn_Resume.pdf]]
+	- Resume PDF: ![[Levi_Kuhn_Resume_NO.pdf]]
 	- Socials: 
-		- (206) 920-5114
 		- ljkuhn33@gmail.com
 		- linkedin.com/in/levijkuhn
 		- github.com/LeviJKuhn
@@ -47,6 +46,7 @@
 
 ## Open questions
 1. Visual style? Recommend rauno.me-style restraint, with one bold accent color and anime.js-like motion.
+	- I stated which site I design i want to emulate, you can choose the bold accent color right now which may be open to change later.  
 2. Custom domain? Recommend starting on github.io; one can be added later.
 	- Does it get more difficult the longer I wait? If not, add it as one of the more final (optional) steps
 3. Who commits? Recommend that I edit and test locally, and you review, commit and push.
