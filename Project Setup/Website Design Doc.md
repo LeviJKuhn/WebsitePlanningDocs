@@ -44,5 +44,5 @@ The github repo for this note vault is:
 - https://github.com/LeviJKuhn/WebsitePlanningDocs
 
 The github repo for the code behind the site is:
-- [https://levijkuhn.github.io/](https://levijkuhn.github.io/)
+- [[https://levijkuhn.github.io/](https://levijkuhn.github.io/)](https://github.com/LeviJKuhn/LeviJKuhn.github.io)
 

@@ -48,4 +48,6 @@
 ## Open questions
 1. Visual style? Recommend rauno.me-style restraint, with one bold accent color and anime.js-like motion.
 2. Custom domain? Recommend starting on github.io; one can be added later.
+	- Does it get more difficult the longer I wait? If not, add it as one of the more final (optional) steps
 3. Who commits? Recommend that I edit and test locally, and you review, commit and push.
+	- Agreed.
